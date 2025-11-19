@@ -1,0 +1,77 @@
+.card {
+  width: 360px;
+  margin: auto;
+  padding: 25px;
+  background: #0a0a0a;
+  border: 2px solid #d1a95f; 
+  border-radius: 12px;
+  text-align: center;
+  color: #d1a95f;
+  font-family: "Courier New", monospace;
+  box-shadow: 0 0 15px rgba(209,169,95,0.2);
+}
+
+h2 {
+  margin-bottom: 20px;
+  font-size: 20px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+select {
+  width: 85%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 2px solid #d1a95f;
+  background: #111;
+  color: #d1a95f;
+  font-family: "Courier New", monospace;
+  font-size: 16px;
+  outline: none;
+}
+
+select option {
+  background: #0a0a0a;
+  color: #d1a95f;
+}
+
+button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  border: 2px solid #d1a95f;
+  border-radius: 8px;
+  background: transparent;
+  color: #d1a95f;
+  cursor: pointer;
+  font-family: "Courier New", monospace;
+  font-size: 15px;
+  transition: all 0.2s ease;
+}
+
+button:hover {
+  background: #d1a95f;
+  color: #0a0a0a;
+}
+
+.resultado {
+  margin-top: 20px;
+  font-size: 18px;
+  letter-spacing: 1px;
+  min-height: 24px;
+}
+
+.admin {
+  color: #ff6666;
+}
+
+.editor {
+  color: #ffcc66;
+}
+
+.lector {
+  color: #66b3ff; 
+}
+
+.neutro {
+  color: #a0a0a0;
+}

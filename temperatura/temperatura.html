@@ -1,0 +1,15 @@
+<div class="card">
+  <h2>Checker de Temperaturas</h2>
+
+  <input 
+    type="number"
+    [(ngModel)]="valorTemp" 
+    placeholder="Escribe la temperatura..."
+  />
+
+  <button (click)="evaluarTemp()">Evaluar</button>
+
+  <p class="resultado" [ngClass]="estadoClase">
+    {{ mensaje }}
+  </p>
+</div>

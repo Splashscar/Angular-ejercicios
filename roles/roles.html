@@ -1,0 +1,16 @@
+<div class="card">
+  <h2>Selector de Roles</h2>
+
+  <select [(ngModel)]="rolSeleccionado">
+    <option value="" disabled selected>Selecciona un rol...</option>
+    <option value="admin">Administrador</option>
+    <option value="editor">Editor</option>
+    <option value="lector">Lector</option>
+  </select>
+
+  <button (click)="evaluarRol()">Confirmar</button>
+
+  <p class="resultado" [ngClass]="rolClase">
+    {{ mensaje }}
+  </p>
+</div>

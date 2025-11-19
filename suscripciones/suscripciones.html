@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Suscripciones</title>
+</head>
+<body>
+    <div class="container mt-4 bg-dark text-white p-4 rounded">
+    <div class="row">
+        <div class="col">
+            <label for="SelectSuscripcion">Selecciona la suscripción que deseas</label>
+            <select id="SelectSuscripcion" [(ngModel)]="sub" class="form-select form-select-lg mb-3 " aria-label=".form-select-lg example">
+                <option value="basico">Plan Básico</option>
+                <option value="estandar">Plan Estándar</option>
+                <option value="premium">Plan Premium</option>
+            </select>
+        </div>
+    </div>
+    <div class="row">
+        <div [ngSwitch]="sub">
+            <div *ngSwitchCase="'basico'">Has seleccionado el Plan Básico: Acceso limitado a contenido y anuncios.</div>
+            <div *ngSwitchCase="'estandar'">Has seleccionado el Plan Estándar: Acceso completo a contenido en HD y sin anuncios.</div>
+            <div *ngSwitchCase="'premium'">Has seleccionado el Plan Premium: Acceso completo a contenido en Ultra HD, sin anuncios y descargas ilimitadas.</div>
+            <div *ngSwitchDefault>Por favor, selecciona un plan de suscripción válido.</div>
+        </div>
+    </div>
+</div>
+</body>
+</html>
+
+
+
+
+
+
+
+
